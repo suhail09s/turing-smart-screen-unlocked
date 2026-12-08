@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Scratch & development test scripts
+scratch/
+/analysis-tools/
+/findings/
+/inspect_program.py
+/logs/
+/dashboard-settings.json
+/dashboard-settings.before-customization.json
+
+# Runtime dashboard logs, temporary state, and live captures
+display-output/
