@@ -1,6 +1,6 @@
 # Your USB PC dashboard
 
-Windows is the supported platform. End-to-end operation on macOS is unverified. See the [platform support table](README.md#platform-support).
+Windows 10 and 11 are supported. macOS support is coming soon. See [platform support](README.md#platform-support).
 
 **Guided setup** opens on first launch. You can reopen it from the sidebar or from **Display → Help me choose a layout**. Check USB detection and orientation, choose a page or rotation, then review brightness and theme. The sample preview works while the display is disconnected. **Cancel** leaves your saved setup intact.
 

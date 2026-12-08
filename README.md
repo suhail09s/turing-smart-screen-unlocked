@@ -100,16 +100,15 @@ Screenshots use sample data.
 - **Identifier**: USB `VID: 0x1A86`, `PID: 0x5722` (`USB35INCHIPSV2`).  
 - **Resolution**: 320 × 480 (Portrait) or 480 × 320 (Landscape).  
 
-![Turing 3.5-inch USB LCD screen with backplate](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionAWithBackplate.jpg)
-
-Hardware reference photo from the [Turing Smart Screen Python hardware guide](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions#with-backplate). Check the USB identifiers above when identifying your display.
+![Turing 3.5-inch USB LCD screen](docs/turing-35-inch-usb-display.png)
 
 ## Platform support
 
 | Platform | Status |
 | --- | --- |
 | Windows 10 and 11 (64-bit) | Supported. Includes the `.cmd` launchers and Windows Now Playing integration. |
-| macOS | Full dashboard and USB hardware support are unverified. The current repository has no validated macOS port. Windows media session integration and the `.cmd` launchers require Windows. |
+
+**macOS support is coming soon.**
 
 ---
 
