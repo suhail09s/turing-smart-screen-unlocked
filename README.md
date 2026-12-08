@@ -114,27 +114,26 @@ Screenshots use sample data.
 
 ## 🚀 Quick Start
 
-### 1. Installation on Windows
+### 1. Install on Windows
 
-Install [Python 3.11 or newer](https://www.python.org/) with Tkinter and add it to PATH. Then run:
+1. Download the **Windows runtime ZIP** from the [latest release](https://github.com/suhail09s/turing-smart-screen-unlocked/releases/latest) and extract it to a folder you can write to, such as Documents.
+2. Install [64-bit Python](https://www.python.org/downloads/windows/) with Tkinter and add Python to PATH. Python 3.11 and 3.12 are tested.
+3. Open PowerShell in the extracted folder and run:
 
-```bash
-git clone https://github.com/suhai09s/turing-smart-screen-unlocked.git
-cd turing-smart-screen-unlocked
+```powershell
+python --version
 python -m pip install -r requirements.txt
 ```
 
-### 2. Starting the Dashboard
+If you prefer Git, clone the repository and run the same commands from its root.
 
-- **Option A (GUI Control Center)**:  
-  Double-click **`Start Dashboard.cmd`** or run:
-  ```powershell
-  python .\dashboard_control.py --start
-  ```
-- **Option B (Direct Background Daemon)**:  
-  ```powershell
-  python .\pc_dashboard.py
-  ```
+### 2. Connect and start
+
+1. Connect the screen with a USB data cable. Close UsbMonitor or any other app using the display.
+2. Double-click **`Start Dashboard.cmd`**. On first launch, follow **Guided setup** to check detection, choose an orientation and layout, and select **Apply & start**.
+3. To change the layout later, reopen the Control Center. Use **Display** to select a page, **Widgets** to choose cards, and **Sources** to configure prayer times and refresh data.
+
+If the launcher does not open, run `python .\dashboard_control.py --start` in PowerShell to see any startup errors. To check the renderer without connecting USB, run `python .\pc_dashboard.py --preview`. Preview images are saved in `display-output/`.
 
 ### 3. Stopping the Dashboard
 
